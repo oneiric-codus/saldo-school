@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Личный кабинет ученика — школа бухгалтеров «Сальдо»</title>
+  <meta name="description" content="Демо-кабинет ученика онлайн-школы «Сальдо»: прогресс по курсу, видеоуроки с материалами и домашние задания.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://oneiric-codus.github.io/saldo-school/cabinet.html">
+  <meta name="theme-color" content="#F4F2ED">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Личный кабинет ученика — «Сальдо»">
+  <meta property="og:description" content="Прогресс, уроки, материалы и домашние задания в одном месте.">
+  <meta property="og:image" content="https://oneiric-codus.github.io/saldo-school/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600&display=swap"></noscript>
+  <link rel="stylesheet" href="css/base.css?v=4">
+  <link rel="stylesheet" href="css/cabinet.css?v=4">
+</head>
+<body class="cab">
+  <a class="skip-link" href="#cab-main">Перейти к содержанию</a>
+
+  <!-- Вход -->
+  <main class="login" data-login hidden>
+    <div class="login__card">
+      <a class="logo" href="index.html" aria-label="Сальдо — на главную">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#16181D"/><path d="M27.5 14.2a9 9 0 1 0 0 11.6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="25" y="18" width="8" height="4" rx="2" fill="#D9F36B"/></svg>
+        <span class="logo__word">Сальдо</span>
+      </a>
+      <h1 class="login__title">Вход в кабинет</h1>
+      <p class="muted">Это демо: подойдут любой email и любой пароль.</p>
+      <form class="form" data-login-form novalidate>
+        <div class="field" data-field="email">
+          <label class="field__label" for="l-email">Email</label>
+          <input class="input" id="l-email" name="email" type="email" autocomplete="username" placeholder="mail@site.ru" aria-describedby="le-email">
+          <p class="field__error" id="le-email" aria-live="polite"></p>
+        </div>
+        <div class="field" data-field="password">
+          <label class="field__label" for="l-pass">Пароль</label>
+          <input class="input" id="l-pass" name="password" type="password" autocomplete="current-password" placeholder="Любой пароль" aria-describedby="le-pass">
+          <p class="field__error" id="le-pass" aria-live="polite"></p>
+        </div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Войти</button>
+      </form>
+      <div class="login__or"><span>или</span></div>
+      <button class="btn btn--outline btn--lg btn--block" type="button" data-demo-login><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Войти как демо-ученик</button>
+      <a class="login__back" href="index.html"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg>Вернуться на сайт</a>
+    </div>
+  </main>
+
+  <!-- Кабинет -->
+  <div class="app" data-app hidden>
+    <aside class="side" aria-label="Меню кабинета">
+      <a class="logo" href="index.html" aria-label="Сальдо — на главную">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#16181D"/><path d="M27.5 14.2a9 9 0 1 0 0 11.6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="25" y="18" width="8" height="4" rx="2" fill="#D9F36B"/></svg>
+        <span class="logo__word">Сальдо</span>
+      </a>
+      <nav class="side__nav" aria-label="Разделы кабинета">
+        <a href="#/learn" data-tab="learn"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg>Обучение</a>
+        <a href="#/lesson" data-tab="lesson"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Урок</a>
+        <a href="#/profile" data-tab="profile"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Профиль</a>
+      </nav>
+      <div class="side__progress">
+        <p class="side__course" data-side-course></p>
+        <div class="progress" aria-hidden="true"><span data-progress-bar></span></div>
+        <p class="side__pct num" data-progress-text></p>
+      </div>
+      <button class="side__logout" type="button" data-logout><svg class="i" aria-hidden="true"><use href="#i-log-out"/></svg>Выйти</button>
+    </aside>
+
+    <header class="topbar">
+      <a class="logo" href="index.html" aria-label="Сальдо — на главную">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#16181D"/><path d="M27.5 14.2a9 9 0 1 0 0 11.6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="25" y="18" width="8" height="4" rx="2" fill="#D9F36B"/></svg>
+        <span class="logo__word">Сальдо</span>
+      </a>
+      <div class="topbar__progress num" data-progress-text-mobile></div>
+      <a class="topbar__ava" href="#/profile" aria-label="Профиль" data-ava></a>
+    </header>
+
+    <main class="main" id="cab-main" tabindex="-1" data-view></main>
+
+    <nav class="tabbar" aria-label="Разделы кабинета">
+      <a href="#/learn" data-tab="learn"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg>Обучение</a>
+      <a href="#/lesson" data-tab="lesson"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Урок</a>
+      <a href="#/profile" data-tab="profile"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Профиль</a>
+    </nav>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="js/data.js?v=4" defer></script>
+  <script src="js/icons.js?v=4" defer></script>
+  <script src="js/core.js?v=4" defer></script>
+  <script src="js/cabinet.js?v=4" defer></script>
+</body>
+</html>

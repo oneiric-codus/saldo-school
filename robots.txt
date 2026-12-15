@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /saldo-school/cabinet.html
+Disallow: /saldo-school/privacy.html
+
+Sitemap: https://oneiric-codus.github.io/saldo-school/sitemap.xml

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Курсы бухгалтеров онлайн с нуля и 1С — школа «Сальдо»</title>
+  <meta name="description" content="Онлайн-школа бухгалтеров «Сальдо»: 5 курсов от налогов ИП до главбуха, практика в 1С, проверка домашних заданий куратором. Первый урок бесплатно.">
+  <link rel="canonical" href="https://oneiric-codus.github.io/saldo-school/">
+  <meta name="theme-color" content="#F4F2ED">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Сальдо">
+  <meta property="og:title" content="«Сальдо» — школа бухгалтеров: на работу через 4 месяца">
+  <meta property="og:description" content="5 онлайн-курсов: с нуля до первой работы, 1С, налоги ИП, зарплата и кадры, главный бухгалтер. Первый урок бесплатно.">
+  <meta property="og:url" content="https://oneiric-codus.github.io/saldo-school/">
+  <meta property="og:image" content="https://oneiric-codus.github.io/saldo-school/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Onest:wght@400;500;600;700&family=Unbounded:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Onest:wght@400;500;600;700&family=Unbounded:wght@600&display=swap"></noscript>
+  <link rel="preload" as="image" href="images/hero-800.webp" imagesrcset="images/hero-800.webp 800w, images/hero.webp 1122w" imagesizes="(min-width: 1024px) 520px, 92vw">
+  <link rel="stylesheet" href="css/base.css?v=4">
+  <link rel="stylesheet" href="css/landing.css?v=4">
+  <link rel="stylesheet" href="css/quiz.css?v=4">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Сальдо — онлайн-школа бухгалтеров",
+    "url": "https://oneiric-codus.github.io/saldo-school/",
+    "logo": "https://oneiric-codus.github.io/saldo-school/favicon.svg",
+    "slogan": "Бухгалтерия, в которой всё сходится",
+    "email": "hello@saldo.school"
+  }
+  </script>
+</head>
+<body class="has-mobile-bar">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Сальдо — на главную">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#16181D"/><path d="M27.5 14.2a9 9 0 1 0 0 11.6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="25" y="18" width="8" height="4" rx="2" fill="#D9F36B"/></svg>
+        <span class="logo__word">Сальдо</span>
+      </a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#kursy">Курсы</a>
+        <a href="#podbor">Подбор</a>
+        <a href="#kak-uchimsya">Как учимся</a>
+        <a href="#otzyvy">Отзывы</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header__actions">
+        <div class="currency" data-currency-switch role="group" aria-label="Валюта цен">
+          <button type="button" data-cur="RUB" aria-pressed="true" aria-label="Рубли">₽</button>
+          <button type="button" data-cur="USD" aria-pressed="false" aria-label="Доллары">$</button>
+          <button type="button" data-cur="KZT" aria-pressed="false" aria-label="Тенге">₸</button>
+        </div>
+        <a class="btn btn--outline btn--sm header__login" href="cabinet.html"><svg class="i" aria-hidden="true"><use href="#i-log-in"/></svg>Войти</a>
+        <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="i i-open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="i i-close" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Разделы (мобильное меню)">
+        <a class="mobile-menu__link" href="#kursy">Курсы</a>
+        <a class="mobile-menu__link" href="#podbor">Подбор курса</a>
+        <a class="mobile-menu__link" href="#kak-uchimsya">Как учимся</a>
+        <a class="mobile-menu__link" href="#otzyvy">Отзывы</a>
+        <a class="mobile-menu__link" href="#faq">FAQ</a>
+      </nav>
+      <div class="mobile-menu__actions">
+        <a class="btn btn--outline" href="cabinet.html"><svg class="i" aria-hidden="true"><use href="#i-log-in"/></svg>Войти в кабинет</a>
+        <button class="btn btn--primary" type="button" data-consult>Получить консультацию</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="pill"><span class="pill__dot" aria-hidden="true"></span>Набор на поток 19 января открыт</span>
+          <h1 class="h1 hero__title" id="hero-title">Освойте бухгалтерию и выходите на работу <span class="mark mark--animate">через 4&nbsp;месяца</span></h1>
+          <p class="hero__sub">Пошаговая программа с практикой в 1С, проверкой домашних заданий и модулем по поиску работы. Начать можно без опыта — первый урок бесплатно.</p>
+          <div class="hero__ctas">
+            <button class="btn btn--primary btn--lg" type="button" data-quiz-open><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg>Подобрать курс</button>
+            <a class="btn btn--outline btn--lg" href="#kursy">Смотреть курсы</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="photo hero__photo">
+            <img src="images/hero-800.webp" srcset="images/hero-800.webp 800w, images/hero.webp 1122w" sizes="(min-width: 1024px) 520px, 92vw" width="1122" height="1402" alt="Преподаватель школы «Сальдо» с ноутбуком улыбается и указывает в сторону" fetchpriority="high">
+          </div>
+          <div class="hero__badge">
+            <div class="avatars" aria-hidden="true"><span>АК</span><span>ДЛ</span><span>МС</span></div>
+            <div><strong class="num">2&#8239;400+</strong><small>выпускников с 2019 года</small></div>
+          </div>
+          <span class="pill pill--dark hero__free"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Первый урок бесплатно</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Бегущая строка -->
+    <div class="ticker" aria-label="Темы обучения: первый урок бесплатно, 1С, НДС, зарплата, УСН, отчётность, проводки, НДФЛ, кадры, Excel">
+      <div class="ticker__track" aria-hidden="true">
+        <div class="ticker__group">
+          <span class="ticker__item">Первый урок бесплатно</span><span class="ticker__item">1С</span><span class="ticker__item">НДС</span><span class="ticker__item">Зарплата</span><span class="ticker__item">УСН</span><span class="ticker__item">Отчётность</span><span class="ticker__item">Проводки</span><span class="ticker__item">НДФЛ</span><span class="ticker__item">Кадры</span><span class="ticker__item">Excel</span>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">Первый урок бесплатно</span><span class="ticker__item">1С</span><span class="ticker__item">НДС</span><span class="ticker__item">Зарплата</span><span class="ticker__item">УСН</span><span class="ticker__item">Отчётность</span><span class="ticker__item">Проводки</span><span class="ticker__item">НДФЛ</span><span class="ticker__item">Кадры</span><span class="ticker__item">Excel</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. О школе -->
+    <section class="section" id="o-shkole" aria-labelledby="about-title">
+      <div class="container bento">
+        <div class="card bento__intro" data-reveal>
+          <h2 class="h2" id="about-title">Учим так, чтобы всё сходилось</h2>
+          <p>Мы не заставляем зубрить план счетов. Сначала разбираемся, откуда берётся каждая цифра, потом закрепляем на практике в 1С.</p>
+          <p>Уроки ведут бухгалтеры, которые работают прямо сейчас. Поэтому в программе то, что пригодится в понедельник утром, а не на экзамене.</p>
+          <div class="facts">
+            <div><strong class="num">5</strong><span>курсов от старта до главбуха</span></div>
+            <div><strong class="num">12</strong><span>кураторов-практиков</span></div>
+            <div><strong class="num">48&nbsp;ч</strong><span>на проверку ДЗ</span></div>
+          </div>
+        </div>
+        <div class="card bento__photo bento__photo--work" data-reveal>
+          <div class="photo">
+            <img src="images/workspace-800.webp" srcset="images/workspace-800.webp 800w, images/workspace.webp 1536w" sizes="(min-width: 768px) 58vw, 92vw" width="1536" height="1024" loading="lazy" alt="Рабочее место бухгалтера: ноутбук, калькулятор, распечатка ведомости и кофе">
+          </div>
+          <div class="notch"><a class="round-btn round-btn--solid" href="#kak-uchimsya" aria-label="Как проходит обучение"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></div>
+        </div>
+        <div class="card stat on-dark" data-reveal>
+          <svg class="stat__wave" data-wave aria-hidden="true"></svg>
+          <div>
+            <div class="stat__num num">87%</div>
+            <p class="stat__text">выпускников находят работу или первых клиентов за 3 месяца после курса</p>
+            <p class="stat__src">По опросу выпускников 2025 года</p>
+          </div>
+          <ul class="tags" aria-label="Чему учим">
+            <li class="pill">1С</li><li class="pill">Налоги</li><li class="pill">Кадры</li><li class="pill">Отчётность</li><li class="pill">Excel</li>
+          </ul>
+        </div>
+        <div class="card bento__photo bento__photo--students" data-reveal>
+          <div class="photo" style="min-height:280px">
+            <img src="images/students-800.webp" srcset="images/students-800.webp 800w, images/students.webp 1536w" sizes="(min-width: 768px) 42vw, 92vw" width="1536" height="1024" loading="lazy" alt="Трое учеников обсуждают задание за столом с ноутбуками и тетрадями">
+          </div>
+          <div class="notch"><a class="round-btn round-btn--solid" href="#otzyvy" aria-label="Отзывы учеников"><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Курсы -->
+    <section class="section dark courses on-dark" id="kursy" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="h2" id="courses-title">Пять курсов: от налогов ИП до главбуха</h2>
+            <p class="lead">Старт ближайшего потока — 19 января. Цены указаны за весь курс.</p>
+          </div>
+          <div class="slider-nav">
+            <button class="round-btn" type="button" data-slider-prev="courses" aria-label="Предыдущие курсы"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+            <button class="round-btn" type="button" data-slider-next="courses" aria-label="Следующие курсы"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </div>
+        </div>
+        <ul class="slider" data-slider="courses" data-courses aria-label="Список курсов"></ul>
+        <p class="slider-hint"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>Листайте, чтобы увидеть все курсы</p>
+      </div>
+    </section>
+
+    <!-- 5. Подбор курса -->
+    <section class="section" id="podbor" aria-labelledby="picker-title">
+      <div class="container">
+        <div class="picker" data-reveal>
+          <div class="picker__text">
+            <div class="picker__steps" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            <h2 class="h2" id="picker-title">Подберём курс за 1 минуту</h2>
+            <p class="lead">Пять коротких вопросов про опыт, цель и время. В конце — курс, тариф и цена в вашей валюте.</p>
+            <button class="btn btn--primary btn--lg" type="button" data-quiz-open><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg>Подобрать курс за 1 минуту</button>
+          </div>
+          <div class="picker__demo">
+            <p class="picker__q">Какой у вас опыт?</p>
+            <button class="answer" type="button" data-quiz-open data-quiz-answer="zero">С нуля<svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <button class="answer" type="button" data-quiz-open data-quiz-answer="base">Есть база<svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <button class="answer" type="button" data-quiz-open data-quiz-answer="pro">Уже работаю бухгалтером<svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Тарифы -->
+    <section class="section" id="tarify" aria-labelledby="tariffs-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="h2" id="tariffs-title">Выберите формат обучения</h2>
+            <p class="lead">Программа одна и та же. Тарифы отличаются поддержкой и сроком доступа.</p>
+          </div>
+          <div class="course-select">
+            <label for="tariff-course">Тарифы курса</label>
+            <select class="select" id="tariff-course" data-tariff-course></select>
+          </div>
+        </div>
+        <div class="tariffs" data-tariffs></div>
+        <p class="tariffs-note"><svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg>Рассрочка без переплаты и возврат денег в первые 14 дней</p>
+      </div>
+    </section>
+
+    <!-- 7. Как учимся -->
+    <section class="section" id="kak-uchimsya" aria-labelledby="steps-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="steps-title">Как проходит обучение</h2>
+        </div>
+        <div class="steps-wrap">
+          <svg class="steps__path" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path d="M40 70 C 180 20, 230 210, 380 170 S 560 40, 640 120 S 840 280, 980 140" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="7 9" vector-effect="non-scaling-stroke"/></svg>
+          <ol class="steps" style="list-style:none;margin:0">
+            <li class="step" data-reveal>
+              <span class="step__pin" aria-hidden="true"></span>
+              <div class="step__top"><span class="step__num">01</span><svg class="i i--lg" aria-hidden="true"><use href="#i-video"/></svg></div>
+              <h3 class="h3">Смотрите уроки</h3>
+              <p>Короткие видео по 15–25 минут с конспектом. Удобно смотреть с телефона в дороге.</p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__pin" aria-hidden="true"></span>
+              <div class="step__top"><span class="step__num">02</span><svg class="i i--lg" aria-hidden="true"><use href="#i-pen"/></svg></div>
+              <h3 class="h3">Делаете практику</h3>
+              <p>Проводки, расчёты и отчёты на учебной компании — так же, как на работе.</p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__pin" aria-hidden="true"></span>
+              <div class="step__top"><span class="step__num">03</span><svg class="i i--lg" aria-hidden="true"><use href="#i-message"/></svg></div>
+              <h3 class="h3">Получаете проверку</h3>
+              <p>Куратор разбирает каждое задание за 48 часов и объясняет ошибки.</p>
+            </li>
+            <li class="step step--done" data-reveal>
+              <span class="step__pin" aria-hidden="true"></span>
+              <div class="step__top"><span class="step__num">04</span><svg class="i i--lg" aria-hidden="true"><use href="#i-briefcase"/></svg></div>
+              <h3 class="h3">Выходите на работу</h3>
+              <p>Собираем резюме, разбираем тестовые задания и готовимся к собеседованию.</p>
+            </li>
+          </ol>
+          <p class="hand-note">
+            <svg viewBox="0 0 70 46" aria-hidden="true"><path d="M4 40 C 18 12, 40 6, 62 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M52 6 L63 14 L51 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Диплом и портфолио готовы!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Календарь потока -->
+    <section class="section" id="raspisanie" aria-labelledby="cal-title" style="padding-top:0">
+      <div class="container schedule">
+        <div class="schedule__text">
+          <h2 class="h2" id="cal-title">Январь 2027: старт нового потока</h2>
+          <p class="lead">Занятия начинаются 19 января. Каждый четверг — живой эфир, где автор курса отвечает на вопросы.</p>
+          <div class="legend" aria-label="Обозначения">
+            <span><i class="l-start"></i>Старт потока</span>
+            <span><i class="l-qa"></i>Живой Q&amp;A</span>
+            <span><i class="l-intro"></i>Вводный эфир</span>
+            <span><i class="l-holiday"></i>Каникулы</span>
+          </div>
+          <button class="btn btn--primary btn--lg" type="button" data-apply data-course="buhgalter-s-nulya" data-tariff="curator">Записаться на поток</button>
+        </div>
+        <div class="cal" data-calendar></div>
+        <ul class="events" data-events aria-label="События января"></ul>
+      </div>
+    </section>
+
+    <!-- 9. Автор -->
+    <section class="section" id="avtor" aria-labelledby="author-title" style="padding-top:0">
+      <div class="container author">
+        <div class="photo author__photo" data-reveal>
+          <img src="images/author-800.webp" srcset="images/author-800.webp 640w, images/author.webp 1254w" sizes="(min-width: 900px) 520px, 92vw" width="1254" height="1254" loading="lazy" alt="Елена Морозова, автор программы и главный бухгалтер">
+        </div>
+        <div data-reveal>
+          <h2 class="sr-only" id="author-title">Автор программы</h2>
+          <span class="pill pill--soft">Автор программы</span>
+          <p class="author__name" style="margin-top:18px">Елена Морозова</p>
+          <p class="author__role">Главный бухгалтер, 15 лет в профессии</p>
+          <ul class="author__facts">
+            <li><b class="num">15 лет</b><span>в бухгалтерии, из них 9 — главным бухгалтером в производстве и рознице</span></li>
+            <li><b class="num">30+</b><span>налоговых проверок, через которые она провела компании без доначислений</span></li>
+            <li><b class="num">2&#8239;400+</b><span>учеников, многие из которых сейчас работают в её команде и у партнёров</span></li>
+          </ul>
+          <blockquote class="quote">
+            Бухгалтерия — это не про зубрёжку проводок. Это про понимание, откуда берётся каждая цифра. Когда понимаешь, всё сходится.
+            <footer>Елена Морозова</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Превью кабинета -->
+    <section class="section" id="kabinet" aria-labelledby="cab-title" style="padding-top:0">
+      <div class="container cabinet-preview">
+        <div class="photo cabinet-preview__photo" data-reveal>
+          <img src="images/cabinet-800.webp" srcset="images/cabinet-800.webp 800w, images/cabinet.webp 1536w" sizes="(min-width: 900px) 56vw, 92vw" width="1536" height="1024" loading="lazy" alt="Ноутбук с открытым видеоуроком в личном кабинете ученика">
+        </div>
+        <div data-reveal>
+          <h2 class="h2" id="cab-title">Всё обучение — в одном кабинете</h2>
+          <ul class="bullets">
+            <li><svg class="i" aria-hidden="true"><use href="#i-bar-chart"/></svg><div><b>Прогресс на виду</b><span>Видно, сколько пройдено и с какого урока продолжить.</span></div></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-video"/></svg><div><b>Уроки с материалами</b><span>Видео, конспект, шаблоны в PDF и Excel под каждым уроком.</span></div></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-message"/></svg><div><b>Домашние задания с разбором</b><span>Сдаёте работу и получаете комментарии куратора прямо в уроке.</span></div></li>
+          </ul>
+          <a class="btn btn--ink btn--lg" href="cabinet.html?demo=1"><svg class="i" aria-hidden="true"><use href="#i-layout"/></svg>Открыть демо-кабинет</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Отзывы -->
+    <section class="section reviews" id="otzyvy" aria-labelledby="reviews-title" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2" id="reviews-title">Что говорят выпускники</h2>
+          <div class="slider-nav">
+            <button class="round-btn" type="button" data-slider-prev="reviews" aria-label="Предыдущий отзыв"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+            <button class="round-btn" type="button" data-slider-next="reviews" aria-label="Следующий отзыв"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+          </div>
+        </div>
+        <!-- DEMO: отзывы-заглушки из data.js (reviews). Замените на реальные отзывы учеников. -->
+        <ul class="slider" data-slider="reviews" data-reviews aria-label="Отзывы"></ul>
+      </div>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+      <div class="container faq">
+        <div class="faq__aside">
+          <h2 class="h2" id="faq-title">Частые вопросы</h2>
+          <p class="lead">Собрали то, о чём спрашивают чаще всего. Не нашли свой вопрос — напишите, ответим по делу.</p>
+          <div class="help on-dark">
+            <div class="help__who">
+              <span class="help__ava" aria-hidden="true">АК</span>
+              <div><b>Анна, менеджер школы</b><span>На связи пн–пт, 9:00–20:00 МСК</span></div>
+            </div>
+            <div class="help__links">
+              <a href="https://t.me/" rel="nofollow noopener" target="_blank"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg>Написать в Telegram<small>@saldo_school</small></a>
+              <a href="mailto:hello@saldo.school"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Написать на почту<small>hello@saldo.school</small></a>
+            </div>
+            <button class="btn btn--marker btn--block" type="button" data-consult>Задать вопрос через форму</button>
+            <div class="help__facts">
+              <div><b class="num">15 мин</b><span>среднее время ответа</span></div>
+              <div><b class="num">14 дней</b><span>на полный возврат</span></div>
+              <div><b class="num">0 ₽</b><span>первый урок</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="acc" data-faq></div>
+      </div>
+    </section>
+
+    <!-- 13. Финальный CTA -->
+    <section class="section" aria-labelledby="final-title" style="padding-top:0">
+      <div class="container">
+        <div class="final on-dark" data-reveal>
+          <svg class="stat__wave" data-wave aria-hidden="true"></svg>
+          <h2 class="h2" id="final-title">Начните с бесплатного урока</h2>
+          <p>Оставьте заявку — пришлём доступ к первому уроку курса и поможем выбрать тариф. Без оплаты и обязательств.</p>
+          <div class="final__actions">
+            <button class="btn btn--marker btn--lg" type="button" data-consult>Получить бесплатный урок</button>
+            <button class="btn btn--light btn--lg" type="button" data-quiz-open>Подобрать курс</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a class="logo" href="index.html" aria-label="Сальдо — на главную">
+            <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#16181D"/><path d="M27.5 14.2a9 9 0 1 0 0 11.6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="25" y="18" width="8" height="4" rx="2" fill="#D9F36B"/></svg>
+            <span class="logo__word">Сальдо</span>
+          </a>
+          <p>Онлайн-школа бухгалтеров. Бухгалтерия, в которой всё сходится.</p>
+        </div>
+        <div class="footer__col">
+          <h3>Курсы</h3>
+          <ul data-footer-courses></ul>
+        </div>
+        <div class="footer__col">
+          <h3>Школа</h3>
+          <ul>
+            <li><a href="#o-shkole">О школе</a></li>
+            <li><a href="#kak-uchimsya">Как учимся</a></li>
+            <li><a href="#avtor">Автор программы</a></li>
+            <li><a href="#otzyvy">Отзывы</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Ученикам</h3>
+          <ul>
+            <li><a href="cabinet.html">Личный кабинет</a></li>
+            <li><a href="#podbor">Подбор курса</a></li>
+            <li><a href="#raspisanie">Расписание</a></li>
+            <li><a href="#faq">Частые вопросы</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Контакты</h3>
+          <ul>
+            <li><a href="https://t.me/" rel="nofollow noopener" target="_blank"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg>@saldo_school</a></li>
+            <li><a href="mailto:hello@saldo.school"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>hello@saldo.school</a></li>
+            <li class="muted" style="font-size:15px;margin-top:6px">Пн–пт, 9:00–19:00 по Москве</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Сальдо. Демо-версия сайта.</span>
+        <div class="footer__legal">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="privacy.html#oferta">Договор-оферта</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Быстрые действия">
+    <button class="btn btn--outline" type="button" data-quiz-open>Подобрать курс</button>
+    <button class="btn btn--primary" type="button" data-consult>Оставить заявку</button>
+  </div>
+
+  <script src="js/data.js?v=4" defer></script>
+  <script src="js/icons.js?v=4" defer></script>
+  <script src="js/core.js?v=4" defer></script>
+  <script src="js/modal-form.js?v=4" defer></script>
+  <script src="js/landing.js?v=4" defer></script>
+  <script src="js/quiz.js?v=4" defer></script>
+</body>
+</html>
