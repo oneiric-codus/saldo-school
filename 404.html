@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@600&display=swap">
   <link rel="stylesheet" href="/saldo-school/css/base.css?v=4">
-  <link rel="preload" as="image" href="/saldo-school/images/404.webp" media="(min-width: 900px)">
+  <link rel="preload" as="image" href="/saldo-school/images/404-desk.webp" media="(min-width: 900px)">
   <style>
     .nf { min-height: 100dvh; display: flex; flex-direction: column; background: #D9D9D8; }
     .nf__top { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; padding: 20px var(--gutter); }
@@ -38,11 +38,12 @@
     }
     @media (min-width: 900px) {
       .nf { position: relative; overflow: hidden; }
-      .nf__media { position: absolute; top: 0; bottom: 0; right: 0; left: 34%; }
-      .nf__media img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 30% 50%; }
-      .nf__media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #D9D9D8 0%, rgba(217,217,216,0) 22%); }
-      .nf__body { margin-block: auto; padding: 0 0 8vh clamp(40px, 6vw, 112px); max-width: min(600px, 38vw); }
-      .nf__title { font-size: min(88px, 6.2vw); }
+      /* Фото начинается сразу за колонкой текста; в кадре desk калькулятор стоит у левого края */
+      .nf__media { position: absolute; top: 0; bottom: 0; right: 0; left: 44%; }
+      .nf__media img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 0% 50%; }
+      .nf__media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #D9D9D8 0%, rgba(217,217,216,0) 6%); }
+      .nf__body { margin-block: auto; width: 44%; max-width: none; padding: 0 clamp(16px, 2vw, 32px) 8vh clamp(40px, 6vw, 112px); justify-items: start; }
+      .nf__title { font-size: min(84px, 5.4vw); }
     }
   </style>
 </head>
@@ -56,7 +57,7 @@
 
     <div class="nf__media">
       <picture>
-        <source media="(min-width: 900px)" srcset="/saldo-school/images/404-900.webp 900w, /saldo-school/images/404.webp 1536w" sizes="100vw">
+        <source media="(min-width: 900px)" srcset="/saldo-school/images/404-desk-800.webp 800w, /saldo-school/images/404-desk.webp 1076w" sizes="56vw">
         <img src="/saldo-school/images/404-mobile.webp" width="800" height="776" alt="Калькулятор показывает 404 рядом со смятой ведомостью, карандашом и ластиком">
       </picture>
     </div>
